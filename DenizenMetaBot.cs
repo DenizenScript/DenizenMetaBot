@@ -308,7 +308,7 @@ namespace DenizenBot
             {
                 CommandPrefix = DenizenMetaBotConstants.COMMAND_PREFIX,
                 AlwaysDownloadUsers = false,
-                GatewayIntents = GatewayIntents.AllUnprivileged | GatewayIntents.MessageContent | GatewayIntents.GuildMessageReactions,
+                GatewayIntents = GatewayIntents.AllUnprivileged,// | GatewayIntents.MessageContent | GatewayIntents.GuildMessageReactions,
                 Initialize = (bot) =>
                 {
                     foreach (Extension ext in Extension.Extensions)
